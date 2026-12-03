@@ -7,3 +7,4 @@ And if you see any "Add to PATH" please make sure it's enabled before installing
 and choose "Use Notepad as Git's default editor".
 And let it install, and go back into the 3.7 folder and you will see a windows.bat file open it and it will create a "autoreload_venv" folder and let eveyrhting install.
 Go to this ip adress: http://127.0.0.1:5000/ and that is how to get 3.7 to work.
+To use kiwireload v7.2.0-8.0.1 experimental, download the How to use kiwireload.txt file and everything you need to know is in there.
