@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<root>
+    <record model="template" xmlid="autoreload.template_index">
+        <field name="xml" t="str">
+            <template t-strip-text=" &#10;">
+                <t t-call="html_base.base">
+                    <t t-set="title">Autoreload V3.7</t>
+                    <t t-set="lang">en</t>
+                    <t t-set="head"/>
+                    <t t-set="body">
+                        <h1>Autoreload V3.7</h1>
+                        <hr/>
+                        <a href="/webclient2">Admin panel (Web UI)</a>
+                        <br/>
+                        <a href="/kiwi">kiwi</a>
+                    </t>
+                </t>
+            </template>
+        </field>
+    </record>
+</root>
