@@ -1,0 +1,9 @@
+To use the KiwiSDR reloaders, you have to follow these exact steps or else they won't work:
+To configure and use both Autoreload V3.5 and 3.7, go into the 3.5 folder and right-click on the "config" JavaScript file and in there you add different KiwiSDR links.
+Also, please don't use 100% of KiwiSDR's usages, it will have you on a timeout for either 30 minutes or 24 hours depending on the SDR.
+After configuring 3.5, open the 3.5 HTML Document.
+For 3.7, you have to download Python 3.12.8 and Git (which are attached in the Autoreload folder)
+And if you see any "Add to PATH" please make sure it's enabled before installing Python, and for Git, you will see a page where it has a dropdown menu to choose what default apps you want
+and choose "Use Notepad as Git's default editor".
+And let it install, and go back into the 3.7 folder and you will see a windows.bat file open it and it will create a "autoreload_venv" folder and let eveyrhting install.
+Go to this ip adress: http://127.0.0.1:5000/ and that is how to get 3.7 to work.
