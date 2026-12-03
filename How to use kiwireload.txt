@@ -1,0 +1,10 @@
+Last Updated: December 3, 2026
+
+Here's how get kiwireload versions 7.2.0-8.0l (experimental) SDR reloaders.
+
+1. Go to this website: https://github.com/noaa-apt/kiwi-reload/releases
+2. Download whatever version you want (8.0.1 experimental is recommended)
+3. Open the exe file and copy this ip into your browser: http://10.219.13.20:5001/ (This is the configuration to add or remove KiwiSDR links
+4. For 8.0.1 experimental, to add KiwiSDR's copy this link and paste it: https://ekt100.github.io/
+5. Scroll down and click the blue button called "Save enabled receivers"
+6. Paste this ip: http://10.219.13.20:5000/ and thats how to get kiwireload to work.
